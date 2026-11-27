@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">  
+</head>
+<body>
+    <h1>Registration Form</h1>
+    
+    <div id="up">
+        <input type="text" placeholder="username" id="un"><br>
+        <input type="password" placeholder="password" id="pw"><br>
+        <button id="login" onclick="login()">Login</button>
+        
+        
+        <h2 id="ans"></h2><br>
+    </div>
+
+    <div id="details"><br>
+        <input type="text" placeholder="name" id="sn"><br>
+        <input type="text" placeholder="email" id="e"><br>
+        <input type="number" placeholder="age" id="a"><br>
+        <input type="number" placeholder="phone number" id="pn"><br>
+        <input type="date" placeholder="date of birth" id="dob"><br>
+        
+        <h4>Gender:</h4>
+        <div id="g">
+            <select id="gender">
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select>
+        </div>
+
+        <div id="dpt">
+            <h4>Department:</h4>
+            <select id="department">
+                <option value="cse">CSE</option>
+                <option value="ece">ECE</option>
+                <option value="eee">EEE</option>
+            </select>
+        </div>
+
+        <div id="ev">
+            <h4>Events:</h4>
+            <select id="events">
+                <option value="coding">poster</option>
+                <option value="quiz">Quiz</option>
+                <option value="sports">hackathon</option>
+            </select>
+        </div>
+
+        <div id="ad">
+            <h4>Address:</h4>
+            <textarea id="address" rows="4" cols="50" placeholder="Enter your address"></textarea>
+        </div>
+
+        <div>
+            <button id="submit" onclick="submitForm()">Submit</button>
+            <!-- Registration status now appears at the bottom -->
+            <h2 id="style-ans"></h2>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
